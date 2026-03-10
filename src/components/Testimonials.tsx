@@ -17,7 +17,7 @@ const Testimonials = () => {
                     className="flex gap-8 px-4"
                 >
                     {/* Duplicated for infinite scroll effect */}
-                    {[1, 2, 3, 4, 1, 2, 3, 4].map((item, idx) => (
+                    {[1, 2, 3, 4, 1, 2, 3, 4].map((_, idx) => (
                         <div key={idx} className="w-[400px] whitespace-normal bg-soft-parchment p-8 rounded-3xl flex flex-col justify-between shrink-0">
                             <div>
                                 <div className="flex text-sage-mist mb-6">

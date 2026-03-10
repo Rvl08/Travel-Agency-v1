@@ -45,7 +45,7 @@ const Packages = () => {
                 </div>
 
                 <motion.div style={{ x }} className="flex gap-12 px-4 md:px-24 pt-40 md:pt-0">
-                    {PACKAGES.map((pkg, idx) => (
+                    {PACKAGES.map((pkg) => (
                         <div
                             key={pkg.id}
                             className="relative w-[85vw] md:w-[600px] h-[60vh] md:h-[70vh] flex-shrink-0 rounded-3xl overflow-hidden group"
