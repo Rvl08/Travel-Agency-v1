@@ -137,7 +137,3 @@ nusastay/
 - **Body:** [Plus Jakarta Sans](https://fonts.google.com/specimen/Plus+Jakarta+Sans) — Geometric Sans-serif, modern & bersih
 
 ---
-
-## 📄 Lisensi
-
-Proyek ini dibuat untuk keperluan pembelajaran dan portofolio. Seluruh konten dan aset bersifat fiktif.
